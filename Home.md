@@ -11,7 +11,7 @@ Other models in C:\AOSService\LocalPackages will be moved to C:\AOSService\Local
 Other models in %INETROOT%\source\metadata will be moved to %INETROOT%\..\Backup\source\metadata
 
 1
-![](images/after.png)
+![](images/After.png)
 
 2
-![](wiki/images/before.png)
+![](wiki/images/Before.png)
