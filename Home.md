@@ -3,7 +3,7 @@ Welcome to the FocusVM wiki!
 This ConsoleApp (re)moves X++ models that are not required for an X++ engineering work load.
 
 # Usage 
-> FocusVM <modelname>
+FocusVM <modelname>
 
 This will keep the model with modelname and all its dependencies. 
 
